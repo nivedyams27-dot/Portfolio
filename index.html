@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M.S.Nivedya | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of a BCA first-year student: skills, projects and achievements.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo">MSN<span>.</span></a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <nav>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <button class="theme-toggle" id="themeToggle" aria-label="Switch light or dark mode">🌙</button>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="floaters" aria-hidden="true">
+    <span>&lt;/&gt;</span><span>{ }</span><span>print()</span><span>int x;</span><span>01</span><span>#</span>
+  </div>
+  <div class="hero-text">
+    <p class="hello">Hello, I'm</p>
+    <h1>M.S.Nivedya</h1>
+    <p class="typing-line"><span id="typing"></span><span class="cursor">|</span></p>
+    <p class="designation">BCA 1st-Year Student &middot; [YOUR COLLEGE NAME]</p>
+    <p class="intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+    <div class="btn-row">
+      <a href="resume.pdf" class="btn btn-primary" download id="resumeBtn">Download Resume</a>
+      <a href="#projects" class="btn btn-outline">View My Projects</a>
+    </div>
+    <div class="social-row">
+      <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="photo-frame"><span>Your photo<br>here</span></div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <h2 class="section-title reveal">About Me</h2>
+  <div class="about-grid">
+    <article class="card reveal"><h3>Education</h3><p>I am a first-year BCA student at [YOUR COLLEGE NAME]. Write a line about your school and what you studied before.</p></article>
+    <article class="card reveal"><h3>Why BCA?</h3><p>Explain in your own words why you picked BCA. Maybe a game, an app or a school project got you curious.</p></article>
+    <article class="card reveal"><h3>Interest in Computer Science</h3><p>Describe what fascinates you: how software works, solving puzzles, building things people can use.</p></article>
+    <article class="card reveal"><h3>Programming Interests</h3><p>Mention the languages or areas you enjoy most right now, for example Python basics or web pages.</p></article>
+    <article class="card reveal"><h3>Learning Goals</h3><p>Example: finish C and Python fundamentals, learn Git, and build three small projects this year.</p></article>
+    <article class="card reveal"><h3>Career Aspirations</h3><p>Share the direction you are exploring, such as software development, data, or web design. It is fine to be unsure.</p></article>
+  </div>
+</section>
+
+<!-- ===== SKILLS (filled by script.js) ===== -->
+<section class="section alt" id="skills">
+  <h2 class="section-title reveal">Technical Skills</h2>
+  <p class="section-sub reveal">Click the &times; on any skill you have not learned yet to remove it. Edit levels in <code>script.js</code>.</p>
+  <div class="skills-grid" id="skillsGrid"></div>
+  <button class="btn btn-outline small" id="resetSkills">Restore all skills</button>
+</section>
+
+<!-- ===== ACHIEVEMENTS (filled by script.js) ===== -->
+<section class="section achievements" id="achievements">
+  <h2 class="section-title reveal">Achievements</h2>
+  <p class="section-sub reveal">Every entry below is a <strong>sample placeholder</strong>. Replace each with something you have genuinely done.</p>
+  <div class="filters" id="achFilters"></div>
+  <div class="ach-grid" id="achGrid"></div>
+</section>
+
+<!-- ===== PROJECTS (filled by script.js) ===== -->
+<section class="section alt" id="projects">
+  <h2 class="section-title reveal">Projects</h2>
+  <p class="section-sub reveal">Project ideas suited to a first-year student. Swap in your own repository and demo links.</p>
+  <div class="projects-grid" id="projectsGrid"></div>
+</section>
+
+<!-- ===== CERTIFICATIONS (filled by script.js) ===== -->
+<section class="section" id="certifications">
+  <h2 class="section-title reveal">Certifications</h2>
+  <p class="section-sub reveal">Placeholders only. Add the certificates you have actually earned.</p>
+  <div class="cert-grid" id="certGrid"></div>
+</section>
+
+<!-- ===== ACTIVITIES + EDUCATION ===== -->
+<section class="section alt" id="activities">
+  <h2 class="section-title reveal">Workshops &amp; Activities</h2>
+  <ol class="timeline" id="activityTimeline"></ol>
+  <h2 class="section-title reveal edu-title">Education</h2>
+  <ol class="timeline" id="eduTimeline"></ol>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
+  <h2 class="section-title reveal">Contact</h2>
+  <div class="contact-grid">
+    <div class="card reveal">
+      <h3>Let's connect</h3>
+      <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username</a></p>
+      <p>GitHub: <a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></p>
+      <p>Location: [Your City, State]</p>
+    </div>
+    <form class="card reveal" id="contactForm" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your name">
+      <small class="error" id="nameErr"></small>
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="you@example.com">
+      <small class="error" id="emailErr"></small>
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" placeholder="What is this about?">
+      <small class="error" id="subjectErr"></small>
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Write your message"></textarea>
+      <small class="error" id="messageErr"></small>
+      <button type="submit" class="btn btn-primary">Check message</button>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><p>&copy; <span id="year"></span> M.S.Nivedya. Built with HTML, CSS and JavaScript.</p></footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+
+<!-- Certificate preview popup -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close preview">&times;</button>
+    <h3 id="modalTitle"></h3>
+    <div class="modal-img">Certificate image placeholder</div>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
